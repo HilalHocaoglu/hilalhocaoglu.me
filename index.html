@@ -3,21 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f5f0">
+  <meta name="theme-color" content="#5b37e9">
   <meta name="description" content="Portfolio of Şükran Hilal Hocaoğlu, Computer Engineering student at Akdeniz University. Projects in mobile development, backend systems, data workflows, and AI applications.">
   <title>Şükran Hilal Hocaoğlu — Software Engineering Portfolio</title>
   <style>
     :root {
       color-scheme: light;
-      --paper: #f4f5f0;
+      --paper: #f6f4fa;
       --white: #fffefa;
-      --ink: #18231f;
-      --muted: #66716b;
-      --line: #d9ded7;
-      --green: #244b3b;
-      --green-deep: #17382c;
-      --lime: #c8ec77;
-      --blue: #405e94;
+      --ink: #211b32;
+      --muted: #666176;
+      --line: #dedbe8;
+      --accent: #5b37e9;
+      --accent-deep: #28135f;
+      --coral: #ff715c;
+      --sun: #ffd166;
+      --accent-soft: #eeeaff;
+      --blue: #5033cf;
       --serif: Georgia, "Times New Roman", serif;
       --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
@@ -26,42 +28,42 @@
     html { scroll-behavior: smooth; scroll-padding-top: 92px; }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--sans); }
     a { color: inherit; }
-    a:focus-visible, button:focus-visible { outline: 3px solid #698b4d; outline-offset: 4px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #7c5cff; outline-offset: 4px; }
     .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .7rem 1rem; background: var(--white); border-radius: 8px; }
     .skip-link:focus { top: 1rem; }
     .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
 
-    .site-header { position: sticky; top: 0; z-index: 10; background: rgb(244 245 240 / 92%); border-bottom: 1px solid rgb(217 222 215 / 78%); backdrop-filter: blur(16px); }
+    .site-header { position: sticky; top: 0; z-index: 10; background: rgb(246 244 250 / 92%); border-bottom: 1px solid rgb(222 219 232 / 78%); backdrop-filter: blur(16px); }
     .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-size: .92rem; font-weight: 750; letter-spacing: -.025em; white-space: nowrap; }
-    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; color: var(--lime); background: var(--green); border-radius: 11px; font: 700 .78rem var(--sans); letter-spacing: -.04em; }
+    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; color: var(--sun); background: var(--accent); border-radius: 11px; font: 700 .78rem var(--sans); letter-spacing: -.04em; }
     .nav-links { display: flex; align-items: center; gap: clamp(16px, 3vw, 34px); }
     .nav-links a, .lang-toggle { color: var(--muted); font: 600 .83rem var(--sans); text-decoration: none; transition: color .18s ease; }
-    .nav-links a:hover, .lang-toggle:hover { color: var(--green); }
+    .nav-links a:hover, .lang-toggle:hover { color: var(--accent); }
     .lang-toggle { border: 1px solid var(--line); background: transparent; color: var(--ink); padding: 8px 12px; border-radius: 999px; cursor: pointer; }
 
-    .hero { padding: clamp(70px, 10vw, 128px) 0 90px; }
+    .hero { padding: clamp(70px, 10vw, 128px) 0 90px; background: radial-gradient(ellipse at 88% 36%, rgb(123 95 255 / 11%), transparent 36%), radial-gradient(ellipse at 72% 81%, rgb(255 113 92 / 7%), transparent 30%); }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); align-items: center; gap: clamp(42px, 8vw, 110px); }
-    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--green); font-size: .77rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #80a95b; box-shadow: 0 0 0 4px rgb(128 169 91 / 15%); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: .77rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 4px rgb(255 113 92 / 16%); }
     h1 { max-width: 760px; margin: 20px 0 18px; font-size: clamp(3.2rem, 7.2vw, 6.4rem); line-height: .99; letter-spacing: -.075em; font-weight: 680; }
-    h1 span { color: var(--green); font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -.065em; }
+    h1 span { color: var(--accent); font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -.065em; }
     .hero-copy { max-width: 660px; color: var(--muted); font-size: clamp(1.04rem, 1.8vw, 1.2rem); line-height: 1.8; }
     .hero-copy strong { color: var(--ink); font-weight: 650; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 19px; border: 1px solid var(--green); border-radius: 8px; background: var(--green); color: white; text-decoration: none; font-size: .9rem; font-weight: 700; transition: transform .18s ease, background .18s ease; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 19px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: white; text-decoration: none; font-size: .9rem; font-weight: 700; transition: transform .18s ease, background .18s ease, box-shadow .18s ease; box-shadow: 0 8px 20px rgb(91 55 233 / 20%); }
     .button::after { content: "↗"; font-size: 1rem; }
-    .button:hover { transform: translateY(-2px); background: var(--green-deep); }
-    .button.secondary { color: var(--green); background: transparent; }
-    .button.secondary:hover { background: rgb(36 75 59 / 6%); }
+    .button:hover { transform: translateY(-2px); background: var(--accent-deep); box-shadow: 0 12px 26px rgb(91 55 233 / 28%); }
+    .button.secondary { color: var(--accent); background: transparent; box-shadow: none; }
+    .button.secondary:hover { background: var(--accent-soft); }
 
-    .signal-card { position: relative; padding: 28px; overflow: hidden; border: 1px solid rgb(255 255 255 / 15%); border-radius: 18px; background: var(--green); color: white; box-shadow: 0 24px 60px rgb(23 56 44 / 14%); }
-    .signal-card::after { content: ""; position: absolute; right: -70px; top: -80px; width: 230px; height: 230px; border: 1px solid rgb(200 236 119 / 28%); border-radius: 50%; box-shadow: 0 0 0 24px rgb(200 236 119 / 5%), 0 0 0 52px rgb(200 236 119 / 4%); pointer-events: none; }
-    .signal-label { position: relative; z-index: 1; color: var(--lime); font-size: .73rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    .signal-card { position: relative; padding: 28px; overflow: hidden; border: 1px solid rgb(255 255 255 / 15%); border-radius: 18px; background: linear-gradient(145deg, var(--accent-deep), var(--accent) 78%); color: white; box-shadow: 0 24px 60px rgb(72 47 172 / 22%); }
+    .signal-card::after { content: ""; position: absolute; right: -70px; top: -80px; width: 230px; height: 230px; border: 1px solid rgb(255 209 102 / 45%); border-radius: 50%; box-shadow: 0 0 0 24px rgb(255 209 102 / 10%), 0 0 0 52px rgb(255 113 92 / 9%); pointer-events: none; }
+    .signal-label { position: relative; z-index: 1; color: var(--sun); font-size: .73rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
     .signal-title { position: relative; z-index: 1; max-width: 270px; margin: 12px 0 25px; font: 400 1.75rem/1.2 var(--serif); }
     .signal-list { position: relative; z-index: 1; display: grid; gap: 10px; }
     .signal-step { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border: 1px solid rgb(255 255 255 / 14%); border-radius: 9px; background: rgb(255 255 255 / 5%); color: rgb(255 255 255 / 90%); font-size: .84rem; }
-    .signal-step b { width: 25px; height: 25px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 7px; background: var(--lime); color: var(--green-deep); font-size: .72rem; }
+    .signal-step b { width: 25px; height: 25px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 7px; background: var(--sun); color: var(--accent-deep); font-size: .72rem; }
     .signal-note { position: relative; z-index: 1; margin: 18px 0 0; color: rgb(255 255 255 / 65%); font-size: .76rem; }
 
     .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -75,28 +77,37 @@
     .section-intro { max-width: 445px; margin: 0; color: var(--muted); font-size: .97rem; }
 
     .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-    .project { min-height: 100%; display: flex; flex-direction: column; padding: clamp(24px, 3.5vw, 36px); border: 1px solid var(--line); border-radius: 14px; background: var(--white); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-    .project:hover { transform: translateY(-4px); border-color: #b9c8b5; box-shadow: 0 18px 45px rgb(24 35 31 / 7%); }
+    .project { --project-accent: var(--accent); position: relative; min-height: 100%; display: flex; flex-direction: column; padding: clamp(24px, 3.5vw, 36px); overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--white); cursor: pointer; transition: transform .28s cubic-bezier(.2,.8,.2,1), box-shadow .28s ease, border-color .28s ease, opacity .28s ease; }
+    .project:nth-child(2) { --project-accent: var(--coral); }
+    .project::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--project-accent); transform: scaleY(.25); transform-origin: bottom; transition: transform .28s ease; }
+    .project:hover, .project:focus-within { transform: translateY(-6px) scale(1.012); border-color: var(--project-accent); box-shadow: 0 22px 50px color-mix(in srgb, var(--project-accent) 20%, transparent); }
+    .project:hover::before, .project:focus-within::before, .project.is-spotlit::before { transform: scaleY(1); }
+    .work-grid.has-spotlight .project:not(.is-spotlit) { opacity: .52; transform: scale(.985); }
+    .project.is-spotlit { z-index: 1; transform: translateY(-8px) scale(1.025); border-color: var(--project-accent); box-shadow: 0 26px 64px color-mix(in srgb, var(--project-accent) 30%, transparent), 0 0 0 3px color-mix(in srgb, var(--project-accent) 20%, transparent); }
     .project-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 22px; }
-    .project-index { color: var(--green); font: italic 1.3rem var(--serif); }
-    .project-status { padding: 5px 9px; border-radius: 999px; background: #edf2e8; color: #426140; font-size: .69rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
+    .project-index { color: var(--project-accent); font: italic 1.3rem var(--serif); }
+    .project-status { padding: 5px 9px; border-radius: 999px; background: color-mix(in srgb, var(--project-accent) 10%, white); color: color-mix(in srgb, var(--project-accent) 78%, black); font-size: .69rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
     .project h3 { margin: 0 0 10px; font-size: 1.55rem; line-height: 1.2; letter-spacing: -.035em; }
     .project p { margin: 0; color: var(--muted); font-size: .92rem; }
-    .project .contribution { margin-top: 14px; padding-left: 14px; border-left: 2px solid var(--lime); color: var(--ink); font-size: .85rem; }
+    .project .contribution { margin-top: 14px; padding-left: 14px; border-left: 2px solid var(--project-accent); color: var(--ink); font-size: .85rem; }
     .chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0 24px; }
-    .chip { padding: 5px 9px; border: 1px solid var(--line); border-radius: 5px; color: #505b55; font-size: .7rem; font-weight: 600; }
-    .project-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; color: var(--green); font-size: .86rem; font-weight: 750; text-decoration: none; }
-    .project-link::after { content: "→"; transition: transform .18s ease; }
+    .chip { padding: 5px 9px; border: 1px solid var(--line); border-radius: 5px; color: #514e63; font-size: .7rem; font-weight: 600; }
+    .project-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-top: auto; padding-top: 5px; }
+    .project-link, .project-open { display: inline-flex; align-items: center; gap: 8px; color: var(--project-accent); font: 750 .86rem var(--sans); text-decoration: none; }
+    .project-open { padding: 8px 11px; border: 1px solid color-mix(in srgb, var(--project-accent) 34%, white); border-radius: 7px; background: color-mix(in srgb, var(--project-accent) 7%, white); cursor: pointer; transition: color .18s ease, background .18s ease, transform .18s ease; }
+    .project-open::after { content: "↗"; }
+    .project-open:hover { transform: translateY(-2px); color: white; background: var(--project-accent); }
+    .project-link::after { content: "↗"; transition: transform .18s ease; }
     .project-link:hover::after { transform: translateX(4px); }
     .note { margin: 15px 0 0; color: var(--muted); font-size: .75rem; }
 
-    .experience { background: #e9ece5; }
-    .timeline { display: grid; gap: 0; border-top: 1px solid #cbd2c9; }
-    .job { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 35px; padding: 27px 0 30px; border-bottom: 1px solid #cbd2c9; }
+    .experience { background: #efedf7; }
+    .timeline { display: grid; gap: 0; border-top: 1px solid #d5d1e1; }
+    .job { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 35px; padding: 27px 0 30px; border-bottom: 1px solid #d5d1e1; }
     .job-date { padding-top: 3px; color: var(--muted); font-size: .8rem; font-weight: 650; }
     .job h3 { margin: 0; font-size: 1.18rem; letter-spacing: -.02em; }
-    .job-org { margin: 2px 0 12px; color: var(--green); font-size: .86rem; font-weight: 650; }
-    .job ul { display: grid; gap: 5px; margin: 0; padding-left: 18px; color: #59645e; font-size: .89rem; }
+    .job-org { margin: 2px 0 12px; color: var(--accent); font-size: .86rem; font-weight: 650; }
+    .job ul { display: grid; gap: 5px; margin: 0; padding-left: 18px; color: #5c596d; font-size: .89rem; }
 
     .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 9vw, 120px); }
     .about-copy { max-width: 670px; color: var(--muted); font-size: 1.05rem; }
@@ -107,18 +118,38 @@
     .skill-group h3 { margin: 0 0 11px; color: var(--muted); font-size: .71rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
     .skill-group p { margin: 0; font-size: .87rem; font-weight: 600; line-height: 1.8; }
 
-    .contact { padding: 72px 0; background: var(--green-deep); color: white; }
+    .contact { padding: 72px 0; background: linear-gradient(125deg, var(--accent-deep), #382081 70%, #5430bd); color: white; }
     .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 36px; }
     .contact h2 { max-width: 560px; margin: 8px 0 10px; font: 400 clamp(2.5rem, 5vw, 4.25rem)/1.04 var(--serif); letter-spacing: -.045em; }
     .contact p { margin: 0; color: rgb(255 255 255 / 70%); }
-    .contact .section-kicker { color: var(--lime); }
-    .contact .button { flex: 0 0 auto; color: var(--green-deep); border-color: var(--lime); background: var(--lime); }
-    .contact .button:hover { background: #d6f593; }
-    .footer { padding: 22px 0; background: var(--green-deep); border-top: 1px solid rgb(255 255 255 / 16%); color: rgb(255 255 255 / 65%); font-size: .76rem; }
+    .contact .section-kicker { color: var(--sun); }
+    .contact .button { flex: 0 0 auto; color: var(--accent-deep); border-color: var(--sun); background: var(--sun); box-shadow: 0 8px 22px rgb(255 209 102 / 18%); }
+    .contact .button:hover { background: #ffe09a; }
+    .footer { padding: 22px 0; background: var(--accent-deep); border-top: 1px solid rgb(255 255 255 / 16%); color: rgb(255 255 255 / 65%); font-size: .76rem; }
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .footer-links { display: flex; gap: 18px; }
     .footer a { text-decoration: none; }
     .footer a:hover { color: white; }
+
+    .project-dialog { width: min(680px, calc(100% - 28px)); max-height: min(88vh, 820px); padding: 0; overflow: auto; border: 1px solid rgb(255 255 255 / 38%); border-radius: 20px; background: var(--white); color: var(--ink); box-shadow: 0 35px 100px rgb(21 10 59 / 38%); }
+    .project-dialog::backdrop { background: rgb(31 17 76 / 68%); backdrop-filter: blur(8px); }
+    .dialog-art { position: relative; min-height: 155px; display: flex; align-items: end; padding: 26px 32px; overflow: hidden; background: linear-gradient(130deg, var(--accent-deep), var(--accent)); color: white; }
+    .dialog-art::before, .dialog-art::after { content: ""; position: absolute; width: 190px; height: 190px; border: 1px solid rgb(255 255 255 / 28%); border-radius: 50%; }
+    .dialog-art::before { right: -15px; top: -110px; box-shadow: 0 0 0 22px rgb(255 255 255 / 7%), 0 0 0 48px rgb(255 255 255 / 5%); }
+    .dialog-art::after { right: 98px; top: 75px; width: 100px; height: 100px; border-color: rgb(255 209 102 / 60%); }
+    .project-dialog[data-project="studyflow-multi-cloud"] .dialog-art { background: linear-gradient(130deg, #b63b47, var(--coral)); }
+    .dialog-kicker { position: relative; z-index: 1; color: var(--sun); font-size: .74rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    .dialog-close { position: absolute; top: 16px; right: 16px; z-index: 2; width: 40px; height: 40px; border: 1px solid rgb(255 255 255 / 32%); border-radius: 50%; background: rgb(255 255 255 / 12%); color: white; font: 400 1.5rem var(--sans); cursor: pointer; }
+    .dialog-close:hover { background: rgb(255 255 255 / 26%); }
+    .dialog-content { padding: 30px 32px 32px; }
+    .dialog-content h2 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 2.8rem); }
+    .dialog-description, .dialog-contribution { color: var(--muted); font-size: .96rem; }
+    .dialog-contribution { margin-top: 18px; padding: 15px 17px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: var(--accent-soft); color: var(--ink); }
+    .project-dialog[data-project="studyflow-multi-cloud"] .dialog-contribution { border-color: var(--coral); background: #fff0ed; }
+    .dialog-content .chips { margin: 20px 0 0; }
+    .dialog-repo { margin-top: 22px; }
+    @keyframes dialog-in { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .project-dialog[open] { animation: dialog-in .26s cubic-bezier(.2,.8,.2,1) both; }
 
     @media (max-width: 800px) {
       .hero-grid { grid-template-columns: 1fr; }
@@ -141,6 +172,8 @@
       .job { grid-template-columns: 1fr; gap: 5px; }
       .contact-inner { align-items: start; flex-direction: column; }
       .footer-inner { align-items: start; flex-direction: column; }
+      .dialog-art { min-height: 130px; padding: 22px; }
+      .dialog-content { padding: 24px 22px 26px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
@@ -206,7 +239,10 @@
           <p data-en="A mobile prototype for analyzing Turkish food labels and presenting condition-specific results with supporting rules and sources." data-tr="Türkçe gıda etiketlerini analiz edip koşula özel sonuçları ilgili kurallar ve kaynaklarla sunan bir mobil prototip.">A mobile prototype for analyzing Turkish food labels and presenting condition-specific results with supporting rules and sources.</p>
           <p class="contribution" data-en="My focus: translating guidelines into condition rules, organizing evidence sources and data-licence notes, and preparing test cases with the team." data-tr="Katkım: kılavuzları koşul kurallarına dönüştürmek, kanıt kaynaklarını ve veri lisansı notlarını düzenlemek, ekiple test senaryoları hazırlamak.">My focus: translating guidelines into condition rules, organizing evidence sources and data-licence notes, and preparing test cases with the team.</p>
           <div class="chips"><span class="chip">Mobile prototype</span><span class="chip">Evidence sources</span><span class="chip">Test cases</span></div>
-          <a class="project-link" href="https://github.com/HilalHocaoglu/nutriScan" target="_blank" rel="noreferrer" data-en="View project repository" data-tr="Proje deposunu görüntüle">View project repository</a>
+          <div class="project-actions">
+            <button class="project-open" type="button" data-en="Explore project" data-tr="Projeyi incele">Explore project</button>
+            <a class="project-link" href="https://github.com/HilalHocaoglu/nutriScan" target="_blank" rel="noreferrer" data-en="Repository" data-tr="Proje deposu">Repository</a>
+          </div>
         </article>
         <article class="project">
           <div class="project-top"><span class="project-index">02 / INDIVIDUAL PROJECT</span><span class="project-status" data-en="Deployed demo" data-tr="Yayındaki demo">Deployed demo</span></div>
@@ -214,7 +250,10 @@
           <p data-en="A study planner with Microsoft sign-in, task management, private note uploads, and event-driven processing across Azure and AWS." data-tr="Microsoft ile giriş, görev yönetimi, özel not yükleme ve Azure ile AWS üzerinde olay tabanlı işleme sunan bir çalışma planlayıcısı.">A study planner with Microsoft sign-in, task management, private note uploads, and event-driven processing across Azure and AWS.</p>
           <p class="contribution" data-en="I designed and implemented the app and deployment flow, then checked sign-in, task persistence, and upload processing end to end. Built with AI coding assistance; architecture, integration, validation, and documentation were my responsibility." data-tr="Uygulama ve dağıtım akışını tasarlayıp geliştirdim; giriş, görevlerin saklanması ve yükleme işleme akışlarını uçtan uca kontrol ettim. Yapay zekâ kodlama desteği kullandım; mimari, entegrasyon, doğrulama ve dokümantasyon sorumluluğu bendeydi.">I designed and implemented the app and deployment flow, then checked sign-in, task persistence, and upload processing end to end. Built with AI coding assistance; architecture, integration, validation, and documentation were my responsibility.</p>
           <div class="chips"><span class="chip">Azure</span><span class="chip">AWS Lambda</span><span class="chip">DynamoDB</span><span class="chip">Microsoft Entra</span></div>
-          <a class="project-link" href="https://github.com/HilalHocaoglu/StudyFlow-MultiCloud" target="_blank" rel="noreferrer" data-en="View project repository" data-tr="Proje deposunu görüntüle">View project repository</a>
+          <div class="project-actions">
+            <button class="project-open" type="button" data-en="Explore project" data-tr="Projeyi incele">Explore project</button>
+            <a class="project-link" href="https://github.com/HilalHocaoglu/StudyFlow-MultiCloud" target="_blank" rel="noreferrer" data-en="Repository" data-tr="Proje deposu">Repository</a>
+          </div>
           <p class="note" data-en="The repository includes architecture, deployment notes, and verification details." data-tr="Depoda mimari, dağıtım notları ve doğrulama ayrıntıları bulunuyor.">The repository includes architecture, deployment notes, and verification details.</p>
         </article>
       </div>
@@ -285,9 +324,76 @@
     </div>
   </footer>
 
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-art">
+      <p class="dialog-kicker" id="dialog-kicker"></p>
+      <form method="dialog"><button class="dialog-close" aria-label="Close project details">×</button></form>
+    </div>
+    <div class="dialog-content">
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description" id="dialog-description"></p>
+      <p class="dialog-contribution" id="dialog-contribution"></p>
+      <div class="chips" id="dialog-chips"></div>
+      <a class="button dialog-repo" id="dialog-repo" href="#" target="_blank" rel="noreferrer">Open repository</a>
+    </div>
+  </dialog>
+
   <script>
     const languageButton = document.querySelector(".lang-toggle");
+    const projectDialog = document.querySelector("#project-dialog");
+    const workGrid = document.querySelector(".work-grid");
+    let activeProject = null;
     let language = "en";
+
+    function highlightProject(card) {
+      workGrid.classList.add("has-spotlight");
+      workGrid.querySelectorAll(".project").forEach((project) => {
+        project.classList.toggle("is-spotlit", project === card);
+      });
+      activeProject = card;
+    }
+
+    function fillProjectDialog(card) {
+      projectDialog.dataset.project = card.id;
+      document.querySelector("#dialog-kicker").textContent =
+        `${card.querySelector(".project-index").textContent} · ${card.querySelector(".project-status").textContent}`;
+      document.querySelector("#dialog-title").textContent = card.querySelector("h3").textContent;
+      document.querySelector("#dialog-description").textContent =
+        card.querySelector("p:not(.contribution):not(.note)").textContent;
+      document.querySelector("#dialog-contribution").textContent =
+        card.querySelector(".contribution").textContent;
+      document.querySelector("#dialog-chips").innerHTML = card.querySelector(".chips").innerHTML;
+      const repository = card.querySelector(".project-link");
+      const dialogRepository = document.querySelector("#dialog-repo");
+      dialogRepository.href = repository.href;
+      dialogRepository.textContent = repository.textContent;
+    }
+
+    function openProject(card) {
+      highlightProject(card);
+      fillProjectDialog(card);
+      projectDialog.showModal();
+    }
+
+    document.querySelectorAll(".project").forEach((card) => {
+      card.id = card.querySelector("h3").textContent.toLowerCase().replaceAll(" ", "-");
+      card.addEventListener("click", (event) => {
+        if (event.target.closest("a, button")) return;
+        openProject(card);
+      });
+      card.querySelector(".project-open").addEventListener("click", () => openProject(card));
+      card.querySelector(".project-link").addEventListener("click", () => highlightProject(card));
+    });
+
+    projectDialog.addEventListener("click", (event) => {
+      if (event.target === projectDialog) projectDialog.close();
+    });
+
+    projectDialog.addEventListener("close", () => {
+      workGrid.classList.remove("has-spotlight");
+      workGrid.querySelectorAll(".project").forEach((project) => project.classList.remove("is-spotlit"));
+      activeProject = null;
+    });
 
     function setLanguage(nextLanguage) {
       language = nextLanguage;
@@ -298,6 +404,7 @@
       document.querySelectorAll("[data-en-html][data-tr-html]").forEach((element) => {
         element.innerHTML = element.dataset[`${language}Html`];
       });
+      if (projectDialog.open && activeProject) fillProjectDialog(activeProject);
       languageButton.setAttribute(
         "aria-label",
         language === "en" ? "Switch language to Turkish" : "Dili İngilizceye değiştir",
