@@ -152,6 +152,18 @@
     .dialog-content { padding: 30px 32px 32px; }
     .dialog-content h2 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 2.8rem); }
     .dialog-description, .dialog-contribution { color: var(--muted); font-size: .96rem; }
+    .dialog-detail { margin-top: 24px; }
+    .dialog-detail h3 { margin: 0 0 13px; font-size: 1.02rem; }
+    .detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+    .detail-item { padding: 15px; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
+    .detail-item b { display: block; margin-bottom: 5px; color: var(--accent); font-size: .78rem; }
+    .detail-item p, .detail-principle p { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.6; }
+    .detail-principle { margin-top: 13px; padding: 16px; border-radius: 11px; background: var(--accent-soft); }
+    .detail-principle b { display: block; margin-bottom: 5px; font-size: .83rem; }
+    .detail-note { margin: 12px 0 0; color: var(--muted); font-size: .78rem; }
+    .detail-role { margin-top: 21px; }
+    .detail-role h3 { margin-bottom: 7px; }
+    .detail-role p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.65; }
     .dialog-contribution { margin-top: 18px; padding: 15px 17px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: var(--accent-soft); color: var(--ink); }
     .project-dialog[data-project="studyflow-multi-cloud"] .dialog-contribution { border-color: var(--coral); background: #fff0ed; }
     .dialog-content .chips { margin: 20px 0 0; }
@@ -182,6 +194,7 @@
       .footer-inner { align-items: start; flex-direction: column; }
       .dialog-art { min-height: 130px; padding: 22px; }
       .dialog-content { padding: 24px 22px 26px; }
+      .detail-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
@@ -244,9 +257,28 @@
         <article class="project">
           <div class="project-top"><span class="project-index" data-en="01 / TEAM PROJECT" data-tr="01 / EKİP PROJESİ">01 / TEAM PROJECT</span><span class="project-status" data-en="In progress" data-tr="Devam ediyor">In progress</span></div>
           <h3>NutriScan</h3>
-          <p data-en="A mobile prototype for analyzing Turkish food labels and presenting condition-specific results with supporting rules and sources." data-tr="Türkçe gıda etiketlerini analiz edip koşula özel sonuçları ilgili kurallar ve kaynaklarla sunan bir mobil prototip.">A mobile prototype for analyzing Turkish food labels and presenting condition-specific results with supporting rules and sources.</p>
-          <p class="contribution" data-en="My focus: translating guidelines into condition rules, organizing evidence sources and data-licence notes, and preparing test cases with the team." data-tr="Katkım: kılavuzları koşul kurallarına dönüştürmek, kanıt kaynaklarını ve veri lisansı notlarını düzenlemek, ekiple test senaryoları hazırlamak.">My focus: translating guidelines into condition rules, organizing evidence sources and data-licence notes, and preparing test cases with the team.</p>
-          <div class="chips"><span class="chip" data-en="Mobile prototype" data-tr="Mobil prototip">Mobile prototype</span><span class="chip" data-en="Evidence sources" data-tr="Kanıt kaynakları">Evidence sources</span><span class="chip" data-en="Test cases" data-tr="Test senaryoları">Test cases</span></div>
+          <p data-en="An in-progress household food project connecting member-aware product checks with weekly meal plans and pantry-informed shopping across supported retailers." data-tr="Hane içi gıda kararları için geliştirilen ekip projesi: kişi bazlı ürün kontrollerini haftalık menü ve kiler verisini kullanan alışveriş planıyla birleştiriyor.">An in-progress household food project connecting member-aware product checks with weekly meal plans and pantry-informed shopping across supported retailers.</p>
+          <p class="contribution" data-en="My focus: safety and household/consent flows, allergen and catalog data, pantry-aware recommendations, and traceable evaluation data." data-tr="Katkım: güvenlik ve hane/rıza akışları, alerjen ve katalog verisi, kiler odaklı öneriler ve izlenebilir değerlendirme verisi.">My focus: safety and household/consent flows, allergen and catalog data, pantry-aware recommendations, and traceable evaluation data.</p>
+          <div class="chips"><span class="chip" data-en="Household & consent" data-tr="Hane ve rıza">Household &amp; consent</span><span class="chip" data-en="Rule-based checks" data-tr="Kural tabanlı kontroller">Rule-based checks</span><span class="chip" data-en="Pantry & planning" data-tr="Kiler ve planlama">Pantry &amp; planning</span></div>
+          <template class="project-details-template">
+            <div class="project-detail-content">
+              <section>
+                <h3 data-en="Product workflow · in progress" data-tr="Ürün akışı · geliştirme sürüyor">Product workflow · in progress</h3>
+                <div class="detail-grid">
+                  <article class="detail-item"><b data-en="01 · Household profiles" data-tr="01 · Hane profilleri">01 · Household profiles</b><p data-en="Each adult maintains their own profile and consent. Household members have separate hard dietary constraints and preferences." data-tr="Her yetişkin kendi profilini ve rıza ayarını yönetir. Hane üyelerinin kesin beslenme kısıtları ve tercihleri ayrı tutulur.">Each adult maintains their own profile and consent. Household members have separate hard dietary constraints and preferences.</p></article>
+                  <article class="detail-item"><b data-en="02 · Product checks" data-tr="02 · Ürün kontrolleri">02 · Product checks</b><p data-en="A barcode scan gives each member one of four explicit outcomes: Not suitable, Caution, No blocking constraint, or Unverified. The matched ingredient, rule, source, and version are shown; missing catalog data leads to label confirmation instead of a guess." data-tr="Barkod taraması her üye için dört açık sonuçtan birini verir: Uygun değil, Dikkat, Engel bulunmadı veya Doğrulanamadı. Eşleşen içerik, kural, kaynak ve sürüm gösterilir; katalogda veri yoksa tahmin yerine etiket doğrulaması istenir.">A barcode scan gives each member one of four explicit outcomes: Not suitable, Caution, No blocking constraint, or Unverified. The matched ingredient, rule, source, and version are shown; missing catalog data leads to label confirmation instead of a guess.</p></article>
+                  <article class="detail-item"><b data-en="03 · Weekly planning" data-tr="03 · Haftalık planlama">03 · Weekly planning</b><p data-en="Weekly menus and shopping lists are planned around every member’s hard constraints, pantry stock and expiry, budget, and supported retailers." data-tr="Haftalık menü ve alışveriş listesi her üyenin kesin kısıtlarına, kiler stoğu ve SKT'ye, bütçeye ve desteklenen marketlere göre hazırlanır.">Weekly menus and shopping lists are planned around every member’s hard constraints, pantry stock and expiry, budget, and supported retailers.</p></article>
+                  <article class="detail-item"><b data-en="04 · Decision history" data-tr="04 · Karar geçmişi">04 · Decision history</b><p data-en="Decisions are recorded so a corrected product entry can be traced to affected results. Uncertain inputs stay Unverified." data-tr="Kararlar kaydedilir; ürün kaydı düzeltildiğinde etkilenen sonuçlar izlenebilir. Belirsiz girdiler Doğrulanamadı kalır.">Decisions are recorded so a corrected product entry can be traced to affected results. Uncertain inputs stay Unverified.</p></article>
+                </div>
+              </section>
+              <aside class="detail-principle"><b data-en="Safety and AI design" data-tr="Güvenlik ve yapay zekâ tasarımı">Safety and AI design</b><p data-en="A deterministic rule engine makes product decisions. Retrieval can suggest ingredient matches and surface evidence; an LLM may explain a result but cannot change it. Missing or uncertain data stays unverified." data-tr="Ürün kararını deterministik kural motoru verir. Bilgi erişimi içerik eşleşmesi önerebilir ve kanıtı gösterebilir; LLM sonucu açıklayabilir ama değiştiremez. Eksik veya belirsiz veri doğrulanamadı olarak kalır.">A deterministic rule engine makes product decisions. Retrieval can suggest ingredient matches and surface evidence; an LLM may explain a result but cannot change it. Missing or uncertain data stays unverified.</p></aside>
+              <section class="detail-role">
+                <h3 data-en="My project contribution" data-tr="Projeye katkım">My project contribution</h3>
+                <p data-en="My focus spans safety; household identity and consent; catalog and allergen data; pantry and recommendations; and the admin backend. Current work includes guideline-sourced rules, source and licence records, allergen evaluation data, and integration test cases." data-tr="Odağım güvenlik; hane kimliği ve rıza; katalog ve alerjen verisi; kiler ve öneriler; yönetici backend'i alanlarını kapsıyor. Güncel katkılarım kılavuz kaynaklı kurallar, kaynak ve lisans kayıtları, alerjen değerlendirme verisi ve entegrasyon test senaryoları.">My focus spans safety; household identity and consent; catalog and allergen data; pantry and recommendations; and the admin backend. Current work includes guideline-sourced rules, source and licence records, allergen evaluation data, and integration test cases.</p>
+              </section>
+              <p class="detail-note" data-en="The project is in progress; this describes its agreed product scope, not a claim that every planned feature is already shipped." data-tr="Proje devam ediyor; bu bölüm kararlaştırılmış ürün kapsamını anlatır, planlanan tüm özelliklerin tamamlandığı iddiasını taşımaz.">The project is in progress; this describes its agreed product scope, not a claim that every planned feature is already shipped.</p>
+            </div>
+          </template>
           <div class="project-actions">
             <button class="project-open" type="button" data-en="Explore project" data-tr="Projeyi incele">Explore project</button>
             <a class="project-link" href="https://github.com/HilalHocaoglu/nutriScan" target="_blank" rel="noreferrer" data-en="Repository" data-tr="Proje deposu">Repository</a>
@@ -340,6 +372,7 @@
     <div class="dialog-content">
       <h2 id="dialog-title"></h2>
       <p class="dialog-description" id="dialog-description"></p>
+      <div class="dialog-detail" id="dialog-detail"></div>
       <p class="dialog-contribution" id="dialog-contribution"></p>
       <div class="chips" id="dialog-chips"></div>
       <a class="button dialog-repo" id="dialog-repo" href="#" target="_blank" rel="noreferrer" data-en="Open repository" data-tr="Proje deposunu aç">Open repository</a>
@@ -370,6 +403,10 @@
         card.querySelector("p:not(.contribution):not(.note)").textContent;
       document.querySelector("#dialog-contribution").textContent =
         card.querySelector(".contribution").textContent;
+      const detailsTemplate = card.querySelector("template.project-details-template");
+      const dialogDetail = document.querySelector("#dialog-detail");
+      dialogDetail.innerHTML = detailsTemplate ? detailsTemplate.innerHTML : "";
+      applyTextLanguage(dialogDetail);
       document.querySelector("#dialog-chips").innerHTML = card.querySelector(".chips").innerHTML;
       const repository = card.querySelector(".project-link");
       const dialogRepository = document.querySelector("#dialog-repo");
@@ -403,15 +440,19 @@
       activeProject = null;
     });
 
+    function applyTextLanguage(root) {
+      root.querySelectorAll("[data-en][data-tr]").forEach((element) => {
+        element.textContent = element.dataset[language];
+      });
+      root.querySelectorAll("[data-en-html][data-tr-html]").forEach((element) => {
+        element.innerHTML = element.dataset[`${language}Html`];
+      });
+    }
+
     function setLanguage(nextLanguage) {
       language = nextLanguage;
       document.documentElement.lang = language;
-      document.querySelectorAll("[data-en][data-tr]").forEach((element) => {
-        element.textContent = element.dataset[language];
-      });
-      document.querySelectorAll("[data-en-html][data-tr-html]").forEach((element) => {
-        element.innerHTML = element.dataset[`${language}Html`];
-      });
+      applyTextLanguage(document);
       document.querySelectorAll("[data-en-aria][data-tr-aria]").forEach((element) => {
         element.setAttribute("aria-label", element.dataset[`${language}Aria`]);
       });
