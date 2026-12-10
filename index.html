@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#5b37e9">
-  <meta name="description" content="Portfolio of Şükran Hilal Hocaoğlu, Computer Engineering student at Akdeniz University. Projects in mobile development, backend systems, data workflows, and AI applications.">
-  <title>Şükran Hilal Hocaoğlu — Software Engineering Portfolio</title>
+  <meta name="theme-color" content="#766bb4">
+  <meta id="meta-description" name="description" content="Portfolio of Şükran Hilal Hocaoğlu, Computer Engineering student at Akdeniz University. Projects in mobile development, backend systems, data workflows, and AI applications." data-meta-en="Portfolio of Şükran Hilal Hocaoğlu, Computer Engineering student at Akdeniz University. Projects in mobile development, backend systems, data workflows, and AI applications." data-meta-tr="Akdeniz Üniversitesi Bilgisayar Mühendisliği öğrencisi Şükran Hilal Hocaoğlu'nun portfolyosu. Mobil geliştirme, backend sistemleri, veri akışları ve yapay zekâ uygulamalarından projeler.">
+  <title data-en="Şükran Hilal Hocaoğlu — Software Engineering Portfolio" data-tr="Şükran Hilal Hocaoğlu — Yazılım Mühendisliği Portfolyosu">Şükran Hilal Hocaoğlu — Software Engineering Portfolio</title>
   <style>
     :root {
       color-scheme: light;
-      --paper: #f6f4fa;
+      --paper: #f8f7fa;
       --white: #fffefa;
-      --ink: #211b32;
-      --muted: #666176;
-      --line: #dedbe8;
-      --accent: #5b37e9;
-      --accent-deep: #28135f;
-      --coral: #ff715c;
-      --sun: #ffd166;
-      --accent-soft: #eeeaff;
-      --blue: #5033cf;
+      --ink: #272433;
+      --muted: #6a6877;
+      --line: #e1dfe8;
+      --accent: #766bb4;
+      --accent-deep: #343249;
+      --coral: #e98b78;
+      --sun: #e9ca78;
+      --accent-soft: #f0eef7;
+      --blue: #686384;
       --serif: Georgia, "Times New Roman", serif;
       --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
@@ -28,7 +28,7 @@
     html { scroll-behavior: smooth; scroll-padding-top: 92px; }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--sans); }
     a { color: inherit; }
-    a:focus-visible, button:focus-visible { outline: 3px solid #7c5cff; outline-offset: 4px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #8277c0; outline-offset: 4px; }
     .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .7rem 1rem; background: var(--white); border-radius: 8px; }
     .skip-link:focus { top: 1rem; }
     .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
@@ -42,7 +42,7 @@
     .nav-links a:hover, .lang-toggle:hover { color: var(--accent); }
     .lang-toggle { border: 1px solid var(--line); background: transparent; color: var(--ink); padding: 8px 12px; border-radius: 999px; cursor: pointer; }
 
-    .hero { padding: clamp(70px, 10vw, 128px) 0 90px; background: radial-gradient(ellipse at 88% 36%, rgb(123 95 255 / 11%), transparent 36%), radial-gradient(ellipse at 72% 81%, rgb(255 113 92 / 7%), transparent 30%); }
+    .hero { padding: clamp(70px, 10vw, 128px) 0 90px; background: radial-gradient(ellipse at 88% 36%, rgb(118 107 180 / 8%), transparent 36%), radial-gradient(ellipse at 72% 81%, rgb(233 139 120 / 6%), transparent 30%); }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); align-items: center; gap: clamp(42px, 8vw, 110px); }
     .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: .77rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
     .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 4px rgb(255 113 92 / 16%); }
@@ -51,14 +51,14 @@
     .hero-copy { max-width: 660px; color: var(--muted); font-size: clamp(1.04rem, 1.8vw, 1.2rem); line-height: 1.8; }
     .hero-copy strong { color: var(--ink); font-weight: 650; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 19px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: white; text-decoration: none; font-size: .9rem; font-weight: 700; transition: transform .18s ease, background .18s ease, box-shadow .18s ease; box-shadow: 0 8px 20px rgb(91 55 233 / 20%); }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 19px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: white; text-decoration: none; font-size: .9rem; font-weight: 700; transition: transform .18s ease, background .18s ease, box-shadow .18s ease; box-shadow: 0 8px 20px rgb(76 69 111 / 14%); }
     .button::after { content: "↗"; font-size: 1rem; }
-    .button:hover { transform: translateY(-2px); background: var(--accent-deep); box-shadow: 0 12px 26px rgb(91 55 233 / 28%); }
+    .button:hover { transform: translateY(-2px); background: var(--accent-deep); box-shadow: 0 12px 26px rgb(76 69 111 / 22%); }
     .button.secondary { color: var(--accent); background: transparent; box-shadow: none; }
     .button.secondary:hover { background: var(--accent-soft); }
 
-    .signal-card { position: relative; padding: 28px; overflow: hidden; border: 1px solid rgb(255 255 255 / 15%); border-radius: 18px; background: linear-gradient(145deg, var(--accent-deep), var(--accent) 78%); color: white; box-shadow: 0 24px 60px rgb(72 47 172 / 22%); }
-    .signal-card::after { content: ""; position: absolute; right: -70px; top: -80px; width: 230px; height: 230px; border: 1px solid rgb(255 209 102 / 45%); border-radius: 50%; box-shadow: 0 0 0 24px rgb(255 209 102 / 10%), 0 0 0 52px rgb(255 113 92 / 9%); pointer-events: none; }
+    .signal-card { position: relative; padding: 28px; overflow: hidden; border: 1px solid rgb(255 255 255 / 15%); border-radius: 18px; background: linear-gradient(145deg, #343249, #65617f 85%); color: white; box-shadow: 0 24px 60px rgb(52 50 73 / 16%); }
+    .signal-card::after { content: ""; position: absolute; right: -70px; top: -80px; width: 230px; height: 230px; border: 1px solid rgb(233 202 120 / 42%); border-radius: 50%; box-shadow: 0 0 0 24px rgb(233 202 120 / 8%), 0 0 0 52px rgb(233 139 120 / 7%); pointer-events: none; }
     .signal-label { position: relative; z-index: 1; color: var(--sun); font-size: .73rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
     .signal-title { position: relative; z-index: 1; max-width: 270px; margin: 12px 0 25px; font: 400 1.75rem/1.2 var(--serif); }
     .signal-list { position: relative; z-index: 1; display: grid; gap: 10px; }
@@ -101,11 +101,14 @@
     .project-link:hover::after { transform: translateX(4px); }
     .note { margin: 15px 0 0; color: var(--muted); font-size: .75rem; }
 
-    .experience { background: #efedf7; }
+    .experience { background: #f0eff5; }
     .timeline { display: grid; gap: 0; border-top: 1px solid #d5d1e1; }
-    .job { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 35px; padding: 27px 0 30px; border-bottom: 1px solid #d5d1e1; }
-    .job-date { padding-top: 3px; color: var(--muted); font-size: .8rem; font-weight: 650; }
-    .job h3 { margin: 0; font-size: 1.18rem; letter-spacing: -.02em; }
+    .job { position: relative; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 35px; margin-inline: -14px; padding: 27px 14px 30px; border-bottom: 1px solid #d5d1e1; border-radius: 12px; transition: transform .22s ease, background .22s ease, box-shadow .22s ease; }
+    .job:hover, .job:focus-within { z-index: 1; transform: translateY(-3px) scale(1.004); background: rgb(255 255 255 / 82%); box-shadow: 0 14px 30px rgb(52 50 73 / 9%); }
+    .job-date { padding-top: 3px; color: var(--muted); font-size: .8rem; font-weight: 650; transition: color .2s ease; }
+    .job:hover .job-date { color: var(--accent); }
+    .job h3 { margin: 0; font-size: 1.18rem; letter-spacing: -.02em; transition: color .2s ease, transform .2s ease; }
+    .job:hover h3 { transform: translateX(3px); color: var(--accent-deep); }
     .job-org { margin: 2px 0 12px; color: var(--accent); font-size: .86rem; font-weight: 650; }
     .job ul { display: grid; gap: 5px; margin: 0; padding-left: 18px; color: #5c596d; font-size: .89rem; }
 
@@ -114,11 +117,16 @@
     .about-copy p { margin: 0 0 17px; }
     .about-copy strong { color: var(--ink); font-weight: 650; }
     .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .skill-group { padding: 19px; border: 1px solid var(--line); border-radius: 10px; background: rgb(255 254 250 / 65%); }
-    .skill-group h3 { margin: 0 0 11px; color: var(--muted); font-size: .71rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+    .skill-group { --skill-accent: var(--accent); position: relative; padding: 19px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: rgb(255 254 250 / 65%); transform-origin: center; transition: transform .22s cubic-bezier(.2,.8,.2,1), border-color .22s ease, box-shadow .22s ease, background .22s ease; }
+    .skill-group:nth-child(even) { --skill-accent: var(--coral); }
+    .skill-group::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--skill-accent); transform: scaleY(0); transform-origin: bottom; transition: transform .22s ease; }
+    .skill-group:hover { z-index: 1; transform: translateY(-5px) scale(1.035); border-color: var(--skill-accent); background: white; box-shadow: 0 14px 30px color-mix(in srgb, var(--skill-accent) 16%, transparent); }
+    .skill-group:hover::before { transform: scaleY(1); }
+    .skill-group h3 { margin: 0 0 11px; color: var(--muted); font-size: .71rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; transition: color .2s ease; }
+    .skill-group:hover h3 { color: var(--skill-accent); }
     .skill-group p { margin: 0; font-size: .87rem; font-weight: 600; line-height: 1.8; }
 
-    .contact { padding: 72px 0; background: linear-gradient(125deg, var(--accent-deep), #382081 70%, #5430bd); color: white; }
+    .contact { padding: 72px 0; background: linear-gradient(125deg, #343249, #4c4964 70%, #5d5876); color: white; }
     .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 36px; }
     .contact h2 { max-width: 560px; margin: 8px 0 10px; font: 400 clamp(2.5rem, 5vw, 4.25rem)/1.04 var(--serif); letter-spacing: -.045em; }
     .contact p { margin: 0; color: rgb(255 255 255 / 70%); }
@@ -183,8 +191,8 @@
 <body>
   <a class="skip-link" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
   <div class="site-header">
-    <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Hilal Hocaoğlu home"><span class="brand-mark">SH</span><span>Şükran Hilal Hocaoğlu</span></a>
+    <nav class="nav wrap" aria-label="Main navigation" data-en-aria="Main navigation" data-tr-aria="Ana menü">
+      <a class="brand" href="#home" aria-label="Hilal Hocaoğlu home" data-en-aria="Hilal Hocaoğlu home" data-tr-aria="Hilal Hocaoğlu ana sayfa"><span class="brand-mark">SH</span><span>Şükran Hilal Hocaoğlu</span></a>
       <div class="nav-links">
         <a href="#work" data-en="Selected work" data-tr="Projeler">Selected work</a>
         <a href="#experience" data-en="Experience" data-tr="Deneyim">Experience</a>
@@ -207,23 +215,23 @@
             <a class="button secondary" href="mailto:hilalhocaoglu20@gmail.com" data-en="Get in touch" data-tr="İletişime geç">Get in touch</a>
           </div>
         </div>
-        <aside class="signal-card" aria-label="Engineering approach">
-          <div class="signal-label" data-en="What I enjoy building" data-tr="Geliştirmeyi sevdiğim işler">What I enjoy building</div>
-          <p class="signal-title" data-en="Useful software starts with a clear path." data-tr="Kullanışlı yazılım, net bir akışla başlar.">Useful software starts with a clear path.</p>
+        <aside class="signal-card" aria-label="Areas I work with" data-en-aria="Areas I work with" data-tr-aria="Çalıştığım alanlar">
+          <div class="signal-label" data-en="Areas I work with" data-tr="Çalıştığım alanlar">Areas I work with</div>
+          <p class="signal-title" data-en="Turning data and ideas into useful product features." data-tr="Veri ve fikirleri kullanışlı ürün özelliklerine dönüştürmek.">Turning data and ideas into useful product features.</p>
           <div class="signal-list">
-            <div class="signal-step"><b>01</b><span data-en="Understand the input" data-tr="Girdiyi anlamak">Understand the input</span></div>
-            <div class="signal-step"><b>02</b><span data-en="Make the logic reliable" data-tr="Mantığı güvenilir kılmak">Make the logic reliable</span></div>
-            <div class="signal-step"><b>03</b><span data-en="Deliver a useful result" data-tr="Kullanışlı bir sonuç sunmak">Deliver a useful result</span></div>
+            <div class="signal-step"><b>01</b><span data-en="Data workflows & APIs" data-tr="Veri akışları ve API'ler">Data workflows &amp; APIs</span></div>
+            <div class="signal-step"><b>02</b><span data-en="Backend & information retrieval" data-tr="Backend ve bilgi erişimi">Backend &amp; information retrieval</span></div>
+            <div class="signal-step"><b>03</b><span data-en="Mobile product features" data-tr="Mobil ürün özellikleri">Mobile product features</span></div>
           </div>
           <p class="signal-note" data-en="Backend · Data · Mobile · AI applications" data-tr="Backend · Veri · Mobil · Yapay zekâ uygulamaları">Backend · Data · Mobile · AI applications</p>
         </aside>
       </div>
     </header>
 
-    <div class="wrap facts" aria-label="Quick facts">
+    <div class="wrap facts" aria-label="Quick facts" data-en-aria="Quick facts" data-tr-aria="Kısa bilgiler">
       <div><span class="fact-label" data-en="University" data-tr="Üniversite">University</span><span class="fact-value">Akdeniz University</span></div>
       <div><span class="fact-label" data-en="Degree" data-tr="Bölüm">Degree</span><span class="fact-value" data-en="Computer Engineering" data-tr="Bilgisayar Mühendisliği">Computer Engineering</span></div>
-      <div><span class="fact-label" data-en="Expected graduation" data-tr="Mezuniyet beklentisi">Expected graduation</span><span class="fact-value">Summer 2027</span></div>
+      <div><span class="fact-label" data-en="Expected graduation" data-tr="Mezuniyet beklentisi">Expected graduation</span><span class="fact-value" data-en="Summer 2027" data-tr="2027 yazı">Summer 2027</span></div>
       <div><span class="fact-label" data-en="Languages" data-tr="Diller">Languages</span><span class="fact-value" data-en="Turkish · English (Upper-Intermediate)" data-tr="Türkçe · İngilizce (Orta-İleri)">Turkish · English (Upper-Intermediate)</span></div>
     </div>
 
@@ -234,18 +242,18 @@
       </div>
       <div class="work-grid">
         <article class="project">
-          <div class="project-top"><span class="project-index">01 / TEAM PROJECT</span><span class="project-status" data-en="In progress" data-tr="Devam ediyor">In progress</span></div>
+          <div class="project-top"><span class="project-index" data-en="01 / TEAM PROJECT" data-tr="01 / EKİP PROJESİ">01 / TEAM PROJECT</span><span class="project-status" data-en="In progress" data-tr="Devam ediyor">In progress</span></div>
           <h3>NutriScan</h3>
           <p data-en="A mobile prototype for analyzing Turkish food labels and presenting condition-specific results with supporting rules and sources." data-tr="Türkçe gıda etiketlerini analiz edip koşula özel sonuçları ilgili kurallar ve kaynaklarla sunan bir mobil prototip.">A mobile prototype for analyzing Turkish food labels and presenting condition-specific results with supporting rules and sources.</p>
           <p class="contribution" data-en="My focus: translating guidelines into condition rules, organizing evidence sources and data-licence notes, and preparing test cases with the team." data-tr="Katkım: kılavuzları koşul kurallarına dönüştürmek, kanıt kaynaklarını ve veri lisansı notlarını düzenlemek, ekiple test senaryoları hazırlamak.">My focus: translating guidelines into condition rules, organizing evidence sources and data-licence notes, and preparing test cases with the team.</p>
-          <div class="chips"><span class="chip">Mobile prototype</span><span class="chip">Evidence sources</span><span class="chip">Test cases</span></div>
+          <div class="chips"><span class="chip" data-en="Mobile prototype" data-tr="Mobil prototip">Mobile prototype</span><span class="chip" data-en="Evidence sources" data-tr="Kanıt kaynakları">Evidence sources</span><span class="chip" data-en="Test cases" data-tr="Test senaryoları">Test cases</span></div>
           <div class="project-actions">
             <button class="project-open" type="button" data-en="Explore project" data-tr="Projeyi incele">Explore project</button>
             <a class="project-link" href="https://github.com/HilalHocaoglu/nutriScan" target="_blank" rel="noreferrer" data-en="Repository" data-tr="Proje deposu">Repository</a>
           </div>
         </article>
         <article class="project">
-          <div class="project-top"><span class="project-index">02 / INDIVIDUAL PROJECT</span><span class="project-status" data-en="Deployed demo" data-tr="Yayındaki demo">Deployed demo</span></div>
+          <div class="project-top"><span class="project-index" data-en="02 / INDIVIDUAL PROJECT" data-tr="02 / BİREYSEL PROJE">02 / INDIVIDUAL PROJECT</span><span class="project-status" data-en="Deployed demo" data-tr="Yayındaki demo">Deployed demo</span></div>
           <h3>StudyFlow Multi-Cloud</h3>
           <p data-en="A study planner with Microsoft sign-in, task management, private note uploads, and event-driven processing across Azure and AWS." data-tr="Microsoft ile giriş, görev yönetimi, özel not yükleme ve Azure ile AWS üzerinde olay tabanlı işleme sunan bir çalışma planlayıcısı.">A study planner with Microsoft sign-in, task management, private note uploads, and event-driven processing across Azure and AWS.</p>
           <p class="contribution" data-en="I designed and implemented the app and deployment flow, then checked sign-in, task persistence, and upload processing end to end. Built with AI coding assistance; architecture, integration, validation, and documentation were my responsibility." data-tr="Uygulama ve dağıtım akışını tasarlayıp geliştirdim; giriş, görevlerin saklanması ve yükleme işleme akışlarını uçtan uca kontrol ettim. Yapay zekâ kodlama desteği kullandım; mimari, entegrasyon, doğrulama ve dokümantasyon sorumluluğu bendeydi.">I designed and implemented the app and deployment flow, then checked sign-in, task persistence, and upload processing end to end. Built with AI coding assistance; architecture, integration, validation, and documentation were my responsibility.</p>
@@ -268,7 +276,7 @@
         <div class="timeline">
           <article class="job">
             <div class="job-date" data-en="Jun — Aug 2026" data-tr="Haz — Ağu 2026">Jun — Aug 2026</div>
-            <div><h3>Software Engineering Intern</h3><p class="job-org">FINRIX · Istanbul, Türkiye</p><ul>
+            <div><h3 data-en="Software Engineering Intern" data-tr="Yazılım Mühendisliği Stajyeri">Software Engineering Intern</h3><p class="job-org" data-en="FINRIX · Istanbul, Türkiye" data-tr="FINRIX · İstanbul, Türkiye">FINRIX · Istanbul, Türkiye</p><ul>
               <li data-en="Built and refactored n8n workflows to collect web and API data and normalize it into JSON feeds for a retrieval-augmented AI agent." data-tr="Web ve API verilerini toplamak, retrieval-augmented bir yapay zekâ aracısı için JSON akışlarına dönüştürmek üzere n8n iş akışları geliştirdim ve düzenledim.">Built and refactored n8n workflows to collect web and API data and normalize it into JSON feeds for a retrieval-augmented AI agent.</li>
               <li data-en="Added JavaScript and RegEx query cleaning, source-specific parsing, validation, and fallback handling." data-tr="JavaScript ve RegEx ile sorgu temizleme, kaynağa özel ayrıştırma, doğrulama ve yedek davranışlar ekledim.">Added JavaScript and RegEx query cleaning, source-specific parsing, validation, and fallback handling.</li>
               <li data-en="Reviewed source workflows, documented data-quality findings, and automated JSON-to-CSV exports for validation." data-tr="Kaynak iş akışlarını gözden geçirdim, veri kalitesi bulgularını belgeledim ve doğrulama için JSON'dan CSV'ye aktarımı otomatikleştirdim.">Reviewed source workflows, documented data-quality findings, and automated JSON-to-CSV exports for validation.</li>
@@ -276,13 +284,13 @@
           </article>
           <article class="job">
             <div class="job-date" data-en="Nov 2025 — May 2026" data-tr="Kas 2025 — May 2026">Nov 2025 — May 2026</div>
-            <div><h3>Student Support Team Member</h3><p class="job-org" data-en="İŞKUR Youth Program · IT Department, Akdeniz University" data-tr="İŞKUR Gençlik Programı · Akdeniz Üniversitesi Bilgi İşlem">İŞKUR Youth Program · IT Department, Akdeniz University</p><ul>
+            <div><h3 data-en="Student Support Team Member" data-tr="Öğrenci Destek Ekibi Üyesi">Student Support Team Member</h3><p class="job-org" data-en="İŞKUR Youth Program · IT Department, Akdeniz University" data-tr="İŞKUR Gençlik Programı · Akdeniz Üniversitesi Bilgi İşlem">İŞKUR Youth Program · IT Department, Akdeniz University</p><ul>
               <li data-en="Helped students troubleshoot campus internet access and install required software, explaining setup steps clearly." data-tr="Öğrencilerin kampüs internet bağlantısı ve gerekli yazılımların kurulumu sorunlarını çözmelerine yardımcı oldum; kurulum adımlarını açıkça anlattım.">Helped students troubleshoot campus internet access and install required software, explaining setup steps clearly.</li>
             </ul></div>
           </article>
           <article class="job">
             <div class="job-date" data-en="Jun — Aug 2025" data-tr="Haz — Ağu 2025">Jun — Aug 2025</div>
-            <div><h3>Software Development Intern</h3><p class="job-org">SAN TSG</p><ul>
+            <div><h3 data-en="Software Development Intern" data-tr="Yazılım Geliştirme Stajyeri">Software Development Intern</h3><p class="job-org">SAN TSG</p><ul>
               <li data-en="Contributed to the Python/Flask backend of RAGby, a documentation assistant that retrieves relevant technical passages to answer user questions." data-tr="Kullanıcı sorularını yanıtlarken ilgili teknik bölümleri getiren dokümantasyon asistanı RAGby'nin Python/Flask backend'ine katkı sundum.">Contributed to the Python/Flask backend of RAGby, a documentation assistant that retrieves relevant technical passages to answer user questions.</li>
               <li data-en="Worked with structured JSON documentation data used by the LangChain and ChromaDB retrieval pipeline." data-tr="LangChain ve ChromaDB bilgi erişim akışında kullanılan yapılandırılmış JSON dokümantasyon verileriyle çalıştım.">Worked with structured JSON documentation data used by the LangChain and ChromaDB retrieval pipeline.</li>
             </ul></div>
@@ -320,21 +328,21 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <span>© <span id="year">2026</span> Şükran Hilal Hocaoğlu</span>
-      <div class="footer-links"><a href="https://github.com/HilalHocaoglu" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/hilalhocaoglu/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:hilalhocaoglu20@gmail.com">Email</a></div>
+      <div class="footer-links"><a href="https://github.com/HilalHocaoglu" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/hilalhocaoglu/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:hilalhocaoglu20@gmail.com" data-en="Email" data-tr="E-posta">Email</a></div>
     </div>
   </footer>
 
   <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
     <div class="dialog-art">
       <p class="dialog-kicker" id="dialog-kicker"></p>
-      <form method="dialog"><button class="dialog-close" aria-label="Close project details">×</button></form>
+      <form method="dialog"><button class="dialog-close" aria-label="Close project details" data-en-aria="Close project details" data-tr-aria="Proje ayrıntılarını kapat">×</button></form>
     </div>
     <div class="dialog-content">
       <h2 id="dialog-title"></h2>
       <p class="dialog-description" id="dialog-description"></p>
       <p class="dialog-contribution" id="dialog-contribution"></p>
       <div class="chips" id="dialog-chips"></div>
-      <a class="button dialog-repo" id="dialog-repo" href="#" target="_blank" rel="noreferrer">Open repository</a>
+      <a class="button dialog-repo" id="dialog-repo" href="#" target="_blank" rel="noreferrer" data-en="Open repository" data-tr="Proje deposunu aç">Open repository</a>
     </div>
   </dialog>
 
@@ -404,6 +412,11 @@
       document.querySelectorAll("[data-en-html][data-tr-html]").forEach((element) => {
         element.innerHTML = element.dataset[`${language}Html`];
       });
+      document.querySelectorAll("[data-en-aria][data-tr-aria]").forEach((element) => {
+        element.setAttribute("aria-label", element.dataset[`${language}Aria`]);
+      });
+      document.querySelector("#meta-description").content =
+        document.querySelector("#meta-description").dataset[`meta${language === "en" ? "En" : "Tr"}`];
       if (projectDialog.open && activeProject) fillProjectDialog(activeProject);
       languageButton.setAttribute(
         "aria-label",
